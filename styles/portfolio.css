@@ -120,7 +120,9 @@ nav .menu a {
     height: 676px;
 }
 
-#about {
+#about,
+#skills,
+#resume {
     padding-top: 130px;
 }
 
@@ -130,13 +132,13 @@ nav .menu a {
     margin: 0 auto;
     text-align: center;
     background-color: #FFF8F3;
-    padding: 131px 156px;
+    padding: 131px 100px;
 }
 
 #about .about-container .about-info {
     display: flex;
     justify-content: space-around;
-    gap: 10px;
+    gap: 50px;
 
 }
 
@@ -152,9 +154,6 @@ nav .menu a {
     font-size: 20px;
 }
 
-#skills {
-    padding-top: 130px;
-}
 
 #skills .skills-container {
     width: 71%;
@@ -191,3 +190,48 @@ nav .menu a {
     color: #757575;
     line-height: 28px;
 }
+
+#resume .rusume-container {
+    width: 71%;
+    max-width: 1140px;
+    margin: 113px auto 0;
+    display: flex;
+    gap: 24px;
+}
+
+.rusume-container .section-title {
+    font-weight: Bold;
+    font-size: 30px;
+    color: #474747;
+    margin-bottom: 30px;
+}
+.rusume-container hr{
+    margin: 30px 0;
+}
+
+.resume-card {
+    max-width: 511px;
+    margin-right: 47px;
+}
+
+.resume-card .card-title {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #474747;
+}
+
+.resume-card .card-short-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #757475;
+
+}
+
+.resume-card .card-text {
+    font-size: 16px;
+    line-height: 28px;
+    color: #757575;
+}
+
